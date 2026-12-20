@@ -253,7 +253,7 @@ const Login = () => {
               noValidate
             >
               <h2 className="text-center text-2xl font-semibold mb-6 dark:text-white text-[#00008A]">
-                Sign In
+                Welcome back
               </h2>
 
               <input
